@@ -1,0 +1,47 @@
+2025-09-29 17:22:37,381 - contract_generator - INFO - Environment variables loaded
+2025-09-29 17:22:37,382 - contract_generator - INFO - New session started with ID: ad3c1b89-a3f5-4264-abf2-72b51a1a62e5
+2025-09-29 17:22:37,399 - contract_generator - INFO - Streamlit page configured
+2025-09-29 17:22:37,399 - contract_generator - INFO - App main function called - Session: ad3c1b89-a3f5-4264-abf2-72b51a1a62e5
+2025-09-29 17:22:53,051 - contract_generator - INFO - Environment variables loaded
+2025-09-29 17:22:53,052 - contract_generator - INFO - New session started with ID: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-29 17:22:53,094 - contract_generator - INFO - Streamlit page configured
+2025-09-29 17:22:53,094 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-29 17:22:54,947 - contract_generator - INFO - Environment variables loaded
+2025-09-29 17:22:54,948 - contract_generator - INFO - Streamlit page configured
+2025-09-29 17:22:54,948 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-29 17:22:54,950 - contract_generator - INFO - User selected contract type: Partnership Dissolution Deed
+2025-09-29 17:22:54,951 - contract_generator - INFO - Template loaded for: Partnership Dissolution Deed
+2025-09-29 17:22:54,978 - contract_generator - INFO - Environment variables loaded
+2025-09-29 17:22:54,979 - contract_generator - INFO - Streamlit page configured
+2025-09-29 17:22:54,979 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-29 17:22:54,981 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-29 17:22:55,003 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-29 17:22:55,010 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-30 15:56:03,035 - contract_generator - INFO - Environment variables loaded
+2025-09-30 15:56:03,036 - contract_generator - INFO - Streamlit page configured
+2025-09-30 15:56:03,036 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-30 15:56:03,040 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-30 15:56:03,068 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-30 15:56:03,074 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-30 15:56:03,184 - contract_generator - INFO - Environment variables loaded
+2025-09-30 15:56:03,184 - contract_generator - INFO - Streamlit page configured
+2025-09-30 15:56:03,184 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-30 15:56:03,185 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-30 15:56:03,202 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-30 15:56:03,207 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.02 seconds
+2025-09-30 15:56:03,208 - contract_generator - INFO - User sent modification request: date of execution to 30th September,2025...
+2025-09-30 15:56:03,208 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-30 15:56:03,208 - contract_generator.ai_assistant - INFO - Processing contract modification request: date of execution to 30th September,2025...
+2025-09-30 15:56:12,643 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-30 15:56:12,673 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 9.46 seconds
+2025-09-30 15:56:12,673 - contract_generator.ai_assistant - INFO - Successfully parsed response with expected format
+2025-09-30 15:56:12,673 - contract_generator.ai_assistant - INFO - Contract modified: -2 character change
+2025-09-30 15:56:12,673 - contract_generator.ai_assistant - INFO - Request processing completed in 9.46 seconds
+2025-09-30 15:56:12,673 - contract_generator - INFO - AI processing completed in 9.46 seconds
+2025-09-30 15:56:12,673 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-30 15:56:12,701 - contract_generator - INFO - Environment variables loaded
+2025-09-30 15:56:12,701 - contract_generator - INFO - Streamlit page configured
+2025-09-30 15:56:12,701 - contract_generator - INFO - App main function called - Session: 1daeec93-4383-408c-a9ce-66212a1322d7
+2025-09-30 15:56:12,702 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-30 15:56:12,729 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-30 15:56:12,746 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds

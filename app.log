@@ -1,0 +1,414 @@
+2025-09-04 12:19:03,171 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:19:03,172 - contract_generator - INFO - New session started with ID: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:19:03,200 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:19:03,200 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:19:07,020 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:19:07,021 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:19:07,022 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:19:07,024 - contract_generator - INFO - User selected contract type: Land Lease Agreement (Agricultural)
+2025-09-04 12:19:07,025 - contract_generator - INFO - Template loaded for: Land Lease Agreement (Agricultural)
+2025-09-04 12:19:07,027 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:19:07,045 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:19:09,672 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:19:09,672 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:19:09,673 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:19:09,676 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:19:09,688 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:19:10,577 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:19:10,578 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:19:10,579 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:19:10,581 - contract_generator - INFO - User selected contract type: Boundary Wall Agreement
+2025-09-04 12:19:10,581 - contract_generator - INFO - Template loaded for: Boundary Wall Agreement
+2025-09-04 12:19:10,583 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:19:10,596 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:20:46,864 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:20:46,866 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:20:46,866 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:20:46,873 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:20:46,894 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:20:50,816 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:20:50,817 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:20:50,817 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:20:50,821 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:20:50,833 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:21:19,869 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:21:19,870 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:21:19,870 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:21:19,873 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:21:19,892 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:21:19,953 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:21:19,953 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:21:19,953 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:21:19,954 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:21:19,961 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:21:19,972 - contract_generator - INFO - User sent modification request: owner 1 name is Parth, date of execution is 1st Se...
+2025-09-04 12:21:19,973 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-04 12:21:19,973 - contract_generator.ai_assistant - INFO - Processing contract modification request: owner 1 name is Parth, date of execution is 1st Se...
+2025-09-04 12:21:35,925 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 12:21:35,947 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 15.97 seconds
+2025-09-04 12:21:35,947 - contract_generator.ai_assistant - WARNING - Response not in expected format, using fallback parsing
+2025-09-04 12:21:35,947 - contract_generator.ai_assistant - INFO - Response appears to be full contract, using as is
+2025-09-04 12:21:35,947 - contract_generator.ai_assistant - INFO - Contract modified: +151 character change
+2025-09-04 12:21:35,947 - contract_generator.ai_assistant - INFO - Request processing completed in 15.97 seconds
+2025-09-04 12:21:35,947 - contract_generator - INFO - AI processing completed in 15.97 seconds
+2025-09-04 12:21:35,947 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-04 12:21:35,948 - contract_generator - ERROR - Error processing request: module 'streamlit' has no attribute 'experimental_rerun'
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/app.py", line 161, in main
+    st.experimental_rerun()
+AttributeError: module 'streamlit' has no attribute 'experimental_rerun'
+2025-09-04 12:22:13,516 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:22:13,517 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:22:13,517 - contract_generator - INFO - App main function called - Session: 6dbf6d45-92ae-441c-8b52-331d85d50e84
+2025-09-04 12:22:13,521 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:22:13,537 - contract_generator.docx_converter - ERROR - Error during DOCX conversion: value must be <type 'int'>, got <class 'float'>
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/utils/docx_converter.py", line 97, in convert_to_docx
+    p.paragraph_format.left_indent = list_level * 0.5
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/text/parfmt.py", line 100, in left_indent
+    pPr.ind_left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/text/parfmt.py", line 161, in ind_left
+    ind.left = value
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/xmlchemy.py", line 219, in set_attr_value
+    str_value = self._simple_type.to_xml(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 30, in to_xml
+    cls.validate(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 144, in validate
+    cls.validate_int_in_range(value, -2147483648, 2147483647)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 51, in validate_int_in_range
+    cls.validate_int(value)
+  File "/Users/parthmadaan/Library/Python/3.9/lib/python/site-packages/docx/oxml/simpletypes.py", line 47, in validate_int
+    raise TypeError("value must be <type 'int'>, got %s" % type(value))
+TypeError: value must be <type 'int'>, got <class 'float'>
+2025-09-04 12:22:13,554 - contract_generator - INFO - Contract downloaded as DOCX: Boundary Wall Agreement
+2025-09-04 12:34:21,762 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:34:21,762 - contract_generator - INFO - New session started with ID: 7ab33255-be65-456d-bdfd-179f7ed99e6f
+2025-09-04 12:34:21,784 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:34:24,969 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:34:24,970 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:34:25,908 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:34:25,908 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:34:25,911 - contract_generator - INFO - User selected contract type: Land Lease Agreement (Agricultural)
+2025-09-04 12:34:25,911 - contract_generator - INFO - Template loaded for: Land Lease Agreement (Agricultural)
+2025-09-04 12:34:25,914 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:34:25,946 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:34:25,954 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:35:58,184 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:35:58,186 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:35:58,196 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:35:58,225 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:35:58,233 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:35:58,271 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:35:58,271 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:35:58,273 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:35:58,290 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:35:58,295 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.02 seconds
+2025-09-04 12:35:58,296 - contract_generator - INFO - User sent modification request: date of execution - 1st September, 2025
+place - De...
+2025-09-04 12:35:58,296 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-04 12:35:58,296 - contract_generator.ai_assistant - INFO - Processing contract modification request: date of execution - 1st September, 2025
+place - De...
+2025-09-04 12:36:22,738 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 12:36:22,761 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 24.46 seconds
+2025-09-04 12:36:22,761 - contract_generator.ai_assistant - WARNING - Response not in expected format, using fallback parsing
+2025-09-04 12:36:22,761 - contract_generator.ai_assistant - INFO - Response appears to be full contract, using as is
+2025-09-04 12:36:22,761 - contract_generator.ai_assistant - INFO - Contract modified: +233 character change
+2025-09-04 12:36:22,761 - contract_generator.ai_assistant - INFO - Request processing completed in 24.47 seconds
+2025-09-04 12:36:22,761 - contract_generator - INFO - AI processing completed in 24.47 seconds
+2025-09-04 12:36:22,762 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-04 12:36:22,762 - contract_generator - ERROR - Error processing request: module 'streamlit' has no attribute 'experimental_rerun'
+Traceback (most recent call last):
+  File "/Users/parthmadaan/Desktop/Contract_Generator/app.py", line 172, in main
+    st.experimental_rerun()
+AttributeError: module 'streamlit' has no attribute 'experimental_rerun'
+2025-09-04 12:38:15,507 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:15,508 - contract_generator - INFO - New session started with ID: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:15,529 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:15,529 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:17,762 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:17,763 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:17,763 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:17,765 - contract_generator - INFO - User selected contract type: Partnership Dissolution Deed
+2025-09-04 12:38:17,765 - contract_generator - INFO - Template loaded for: Partnership Dissolution Deed
+2025-09-04 12:38:17,791 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:17,791 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:17,792 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:17,794 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:38:17,818 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-04 12:38:17,823 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:38:25,897 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:25,898 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:25,898 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:25,901 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:38:25,927 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-04 12:38:25,935 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:38:25,987 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:25,987 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:25,987 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:25,989 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:38:26,008 - contract_generator.docx_converter - INFO - Document structure: 7 headings, 43 paragraphs, 11 list items
+2025-09-04 12:38:26,014 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.02 seconds
+2025-09-04 12:38:26,015 - contract_generator - INFO - User sent modification request: date of execution - 1st September, 2025
+place - De...
+2025-09-04 12:38:26,016 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-04 12:38:26,016 - contract_generator.ai_assistant - INFO - Processing contract modification request: date of execution - 1st September, 2025
+place - De...
+2025-09-04 12:38:39,631 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 12:38:39,653 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 13.64 seconds
+2025-09-04 12:38:39,653 - contract_generator.ai_assistant - WARNING - Response not in expected format, using fallback parsing
+2025-09-04 12:38:39,653 - contract_generator.ai_assistant - INFO - Response appears to be full contract, using as is
+2025-09-04 12:38:39,653 - contract_generator.ai_assistant - INFO - Contract modified: +281 character change
+2025-09-04 12:38:39,653 - contract_generator.ai_assistant - INFO - Request processing completed in 13.64 seconds
+2025-09-04 12:38:39,653 - contract_generator - INFO - AI processing completed in 13.64 seconds
+2025-09-04 12:38:39,653 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-04 12:38:39,692 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:38:39,693 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:38:39,693 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:38:39,694 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:38:39,723 - contract_generator.docx_converter - INFO - Document structure: 9 headings, 45 paragraphs, 15 list items
+2025-09-04 12:38:39,739 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:43:48,453 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:43:48,454 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:43:48,454 - contract_generator - INFO - App main function called - Session: f13635a3-615a-483f-802b-95737ee764b4
+2025-09-04 12:43:48,460 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:43:48,492 - contract_generator.docx_converter - INFO - Document structure: 9 headings, 45 paragraphs, 15 list items
+2025-09-04 12:43:48,501 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:43:48,502 - contract_generator - INFO - Contract downloaded as DOCX: Partnership Dissolution Deed
+2025-09-04 12:48:19,909 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:48:19,909 - contract_generator - INFO - New session started with ID: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:48:19,930 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:48:19,930 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:48:24,487 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:48:24,488 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:48:24,488 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:48:27,293 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:48:27,294 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:48:27,294 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:48:27,295 - contract_generator - INFO - User selected contract type: Land Lease Agreement (Agricultural)
+2025-09-04 12:48:27,296 - contract_generator - INFO - Template loaded for: Land Lease Agreement (Agricultural)
+2025-09-04 12:48:27,321 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:48:27,321 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:48:27,322 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:48:27,323 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:48:27,345 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:48:27,351 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:49:05,113 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:49:05,115 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:49:05,115 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:49:05,126 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:49:05,157 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:49:05,165 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:49:05,212 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:49:05,213 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:49:05,213 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:49:05,214 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:49:05,231 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:49:05,236 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.02 seconds
+2025-09-04 12:49:05,237 - contract_generator - INFO - User sent modification request: name change to parth, age is 33, date is 1st Sept,...
+2025-09-04 12:49:05,237 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-04 12:49:05,237 - contract_generator.ai_assistant - INFO - Processing contract modification request: name change to parth, age is 33, date is 1st Sept,...
+2025-09-04 12:49:23,075 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 12:49:23,082 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 17.85 seconds
+2025-09-04 12:49:23,083 - contract_generator.ai_assistant - INFO - Successfully parsed response with expected format
+2025-09-04 12:49:23,083 - contract_generator.ai_assistant - INFO - Contract modified: -57 character change
+2025-09-04 12:49:23,083 - contract_generator.ai_assistant - INFO - Request processing completed in 17.85 seconds
+2025-09-04 12:49:23,083 - contract_generator - INFO - AI processing completed in 17.85 seconds
+2025-09-04 12:49:23,083 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-04 12:49:23,117 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:49:23,118 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:49:23,118 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:49:23,119 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:49:23,136 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:49:23,142 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.02 seconds
+2025-09-04 12:49:54,974 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:49:54,975 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:49:54,975 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:49:54,978 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:49:55,004 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:49:55,012 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:49:55,013 - contract_generator - INFO - Contract downloaded as DOCX: Land Lease Agreement (Agricultural)
+2025-09-04 12:53:03,270 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:53:03,271 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:53:03,272 - contract_generator - INFO - App main function called - Session: 31a0e9ee-9856-4e89-b6ba-247359d1efa9
+2025-09-04 12:53:03,277 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:53:03,305 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:53:03,312 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:53:05,304 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:53:05,304 - contract_generator - INFO - New session started with ID: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:53:05,305 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:53:05,305 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:53:09,339 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:53:09,340 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:53:09,340 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:53:11,954 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:53:11,956 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:53:11,956 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:53:11,958 - contract_generator - INFO - User selected contract type: Land Lease Agreement (Agricultural)
+2025-09-04 12:53:11,958 - contract_generator - INFO - Template loaded for: Land Lease Agreement (Agricultural)
+2025-09-04 12:53:11,992 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:53:11,992 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:53:11,993 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:53:11,994 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:53:12,015 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:53:12,021 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:54:01,951 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:54:01,952 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:54:01,952 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:54:01,955 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:54:01,981 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:54:01,988 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:54:02,047 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:54:02,047 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:54:02,047 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:54:02,049 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:54:02,068 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:54:02,075 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:54:02,076 - contract_generator - INFO - User sent modification request: name change to parth, age is 33, date is 1st Sept,...
+2025-09-04 12:54:02,077 - contract_generator - INFO - Calling AI assistant for contract modification
+2025-09-04 12:54:02,077 - contract_generator.ai_assistant - INFO - Processing contract modification request: name change to parth, age is 33, date is 1st Sept,...
+2025-09-04 12:54:21,846 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 12:54:21,855 - contract_generator.ai_assistant - INFO - OpenAI API call completed in 19.78 seconds
+2025-09-04 12:54:21,856 - contract_generator.ai_assistant - INFO - Successfully parsed response with expected format
+2025-09-04 12:54:21,856 - contract_generator.ai_assistant - INFO - Contract modified: -57 character change
+2025-09-04 12:54:21,856 - contract_generator.ai_assistant - INFO - Request processing completed in 19.78 seconds
+2025-09-04 12:54:21,856 - contract_generator - INFO - AI processing completed in 19.78 seconds
+2025-09-04 12:54:21,856 - contract_generator - INFO - Contract text updated with AI modifications
+2025-09-04 12:54:21,893 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:54:21,893 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:54:21,893 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:54:21,895 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:54:21,914 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:54:21,920 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.03 seconds
+2025-09-04 12:55:12,161 - contract_generator - INFO - Environment variables loaded
+2025-09-04 12:55:12,165 - contract_generator - INFO - Streamlit page configured
+2025-09-04 12:55:12,165 - contract_generator - INFO - App main function called - Session: 160db45e-1c1d-43fa-a94f-c2057ddf2ffd
+2025-09-04 12:55:12,169 - contract_generator.docx_converter - INFO - Starting DOCX conversion
+2025-09-04 12:55:12,199 - contract_generator.docx_converter - INFO - Document structure: 4 headings, 61 paragraphs, 13 list items
+2025-09-04 12:55:12,207 - contract_generator.docx_converter - INFO - DOCX conversion completed in 0.04 seconds
+2025-09-04 12:55:12,208 - contract_generator - INFO - Contract downloaded as DOCX: Land Lease Agreement (Agricultural)
